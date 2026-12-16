@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Vellum",
+  "description": "Minimalist storefront for archival fine art prints, luxury cotton postcards, and calibrated digital stationery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
